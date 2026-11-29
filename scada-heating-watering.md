@@ -8,88 +8,23 @@
 
 ## Ведомость по квартирам
 
-<table>
-  <thead>
-    <tr>
-      <th rowspan="2" scope="col">Точки и оборудование</th>
-      <th colspan="2">Квартира №165</th>
-      <th colspan="2">Квартира №166</th>
-      <th rowspan="2" scope="col">Всего</th>
-    </tr>
-    <tr>
-      <th scope="col">ГВС / ХВС</th>
-      <th scope="col">Отопление</th>
-      <th scope="col">ГВС / ХВС</th>
-      <th scope="col">Отопление</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <th scope="row">Контроллер Waveshare</th>
-      <td colspan="2">1</td>
-      <td colspan="2">1</td>
-      <td>2</td>
-    </tr>
-    <tr>
-      <th scope="row">Датчики давления PT-506 / входы 4–20 мА</th>
-      <td>8</td>
-      <td>2</td>
-      <td>8</td>
-      <td>2</td>
-      <td>20</td>
-    </tr>
-    <tr>
-      <th scope="row">Датчики температуры / температурные входы</th>
-      <td>2</td>
-      <td>7 (2 общих + 5 зональных)</td>
-      <td>2</td>
-      <td>4 (2 общих + 2 зональных)</td>
-      <td>15</td>
-    </tr>
-    <tr>
-      <th scope="row">Шаровые электрокраны</th>
-      <td>2</td>
-      <td>2</td>
-      <td>2</td>
-      <td>2</td>
-      <td>8</td>
-    </tr>
-    <tr>
-      <th scope="row">Соленоидные клапаны гигиенического душа</th>
-      <td>2</td>
-      <td>—</td>
-      <td>2</td>
-      <td>—</td>
-      <td>4</td>
-    </tr>
-    <tr>
-      <th scope="row">Зональные термоактуаторы</th>
-      <td>—</td>
-      <td>5</td>
-      <td>—</td>
-      <td>2</td>
-      <td>7</td>
-    </tr>
-    <tr>
-      <th scope="row">Всего управляемых устройств</th>
-      <td>4</td>
-      <td>7</td>
-      <td>4</td>
-      <td>4</td>
-      <td>19</td>
-    </tr>
-    <tr>
-      <th scope="row">Импульсные водосчётчики / DI</th>
-      <td>4 (2 квартирных + 2 в резерве для МОП)</td>
-      <td>—</td>
-      <td>4 (2 квартирных + 2 в резерве для МОП)</td>
-      <td>—</td>
-      <td>8 (4 рабочих + 4 резервных)</td>
-    </tr>
-  </tbody>
-</table>
-
-Всего для квартиры №165 — 10 входов давления, 9 температурных входов и 11 управляемых устройств. Для квартиры №166 — 10, 6 и 8 соответственно.
+| Точки и оборудование | Кв. 165 | Кв. 166 | Всего |
+|---|---:|---:|---:|
+| Контроллер Waveshare | 1 | 1 | 2 |
+| Давление воды, PT-506 | 8 | 8 | 16 |
+| Давление отопления, PT-506 | 2 | 2 | 4 |
+| **Входы давления 4–20 мА** | **10** | **10** | **20** |
+| Температура подачи ХВС и ГВС | 2 | 2 | 4 |
+| Температура общей подачи и обратки отопления | 2 | 2 | 4 |
+| Температура обраток отопительных зон | 5 | 2 | 7 |
+| **Температурные входы** | **9** | **6** | **15** |
+| Шаровые электрокраны ХВС, ГВС, подачи и обратки отопления | 4 | 4 | 8 |
+| Электромагнитные клапаны ХВС и ГВС гигиенического душа | 2 | 2 | 4 |
+| Зональные термоактуаторы гребёнки отопления | 5 | 2 | 7 |
+| **Управляемые исполнительные устройства** | **11** | **8** | **19** |
+| Квартирные импульсные водосчётчики / рабочие DI | 2 | 2 | 4 |
+| Существующие водосчётчики в МОП / резерв DI под их сигналы | 2 | 2 | 4 |
+| **Водосчётчики с учётом МОП / DI с учётом резерва** | **4** | **4** | **8** |
 
 ### Квартира №165
 
@@ -152,21 +87,105 @@
 
 Количество указано для базовой комплектации двух квартир. В таблице указаны нужные исполнения. «Поиск на AliExpress» означает, что точная карточка позиции не подтверждена. Наличие и доставку проверять в выбранном регионе.
 
-| Позиция | Кв. 165 | Кв. 166 | Всего | Модель, исполнение и ссылки |
-|---|---:|---:|---:|---|
-| Контроллер | 1 | 1 | 2 | Waveshare ESP32-S3-POE-ETH-8DI-8DO. [AliExpress](https://www.aliexpress.com/item/1005010008895605.html), [документация](https://docs.waveshare.com/ESP32-S3-POE-ETH-8DI-8DO). |
-| Датчик давления 4–20 мА | 10 | 10 | 20 | **PT-506, 0–10 бар (0–1 МПа), 4–20 мА, G1/4**, для петли 24 В DC. В карточке выбрать вариант `0–10 bar` или `0–1 MPa`. [AliExpress, TOSEASTAR](https://aliexpress.ru/item/1005004992430777.html), [AliExpress, второй продавец](https://aliexpress.ru/item/4000229436439.html), [AliExpress, Vertex](https://aliexpress.ru/item/1005009807695189.html), [паспорт семейства OULD](https://ouldsensors.com/products/pt-506/). Для ХВС и ГВС подтвердить допуск к контакту с питьевой водой. Для всех точек подтвердить допустимую температуру среды и питание петли конкретного исполнения. |
-| АЦП давления, 8 токовых входов | 2 | 2 | 4 | Waveshare Modbus RTU Analog Input 8CH, SKU **25821**, в карточке выбрать версию `Modbus RTU Analog Input 8CH` без `(B)`. По 16 входов на квартиру, 10 рабочих либо 12 с дополнительными точками PI. [AliExpress](https://www.aliexpress.com/item/1005009515309085.html), [настройка 4–20 мА и регистры](https://www.waveshare.com/wiki/Modbus_RTU_Analog_Input_8CH). |
-| Датчик температуры воды | 2 | 2 | 4 | Предварительно NTC 10 кОм B3950 в исполнении для выбранного способа монтажа на ХВС и ГВС. При отдельном измерении ГВС до и после догрева добавить по одному датчику на квартиру. [Поиск на AliExpress](https://aliexpress.ru/wholesale?SearchText=NTC%2010K%20B3950%20temperature%20probe%20stainless%20steel%20thermowell). |
-| Датчик температуры отопления | 7 | 4 | 11 | Предварительно NTC 10 кОм B3950. По два датчика на общую подачу и обратку, остальные на обратки зон. [Поиск на AliExpress](https://aliexpress.ru/wholesale?SearchText=NTC%2010K%20B3950%20pipe%20temperature%20sensor%20clamp%20probe). |
-| АЦП температуры, 8 входов NTC | 2 | 1 | 3 | Eletechsup NT57B08, вариант `With DIN Case`. Ёмкость 16 / 8 входов. Выбор применим при NTC 10 кОм B3950. Модуль рассчитан на питание 7–25 В DC, проверить верхний предел щитового питания. [AliExpress](https://www.aliexpress.com/item/1005009972994634.html), [описание и команды Modbus](https://eletechsup.com/products/nt57b08-8ch-temperature-resistance-acquisition-board). |
-| Релейный модуль, 8 каналов | 1 | 1 | 2 | Waveshare Modbus RTU Relay (B), SKU **25739**. По шесть рабочих выходов, если шаровым приводам достаточно одной команды на кран. При раздельных командах открытия и закрытия обеспечить 10 выходов на квартиру. [AliExpress](https://www.aliexpress.com/item/1005013088029374.html), [карта Modbus](https://www.waveshare.com/wiki/Modbus_RTU_Relay_%28B%29). |
-| Шаровой кран с электроприводом | 4 | 4 | 8 | DN20, по одному на ХВС, ГВС, Т1 и Т2 каждой квартиры. Выбрать исполнение после согласования напряжения питания и схемы управления приводом. Ссылка ведёт на поиск вариантов 24 В DC. [Поиск на AliExpress](https://aliexpress.ru/wholesale?SearchText=DN20%20G3%2F4%2024V%20DC%20normally%20closed%20motorized%20ball%20valve). |
-| Соленоидный клапан гигиенического душа | 2 | 2 | 4 | Росма СК-12-15, DN15, НЗ, 24 В, арт. **13040** по комплектации ОВК. Подтвердить исполнение катушки для 24 В DC. [Карточка](https://fwater.ru/catalog/zapornaya_armatura_i_reguliruyushchaya/solenoidnye_klapany/rosma_1/klapan_solenoidnyy_1_2_normalno_zakrytyy_du_15_mm_sk_12_15_vv_nz_24_v_rosma/). [Поиск на AliExpress](https://aliexpress.ru/wholesale?SearchText=ROSMA%20SK-12-15%2013040%2024V%20solenoid%20valve). |
-| Термоактуатор отопления | 5 | 2 | 7 | РЕХАУ UNI, 24 В, НЗ, арт. **13683661001** по ОВК. Перед подключением сверить допустимое питание и период управления. [Карточка производителя](https://pro.rhsolutions.ru/catalog/sistemi-avtomatiki-otopleniya-i-vodosnabzheniya-349/termostati-nea-i-komponenti-375/servoprivod-rekhau-uni-7714/). [Поиск на AliExpress](https://aliexpress.ru/wholesale?SearchText=REHAU%20UNI%2013683661001%2024V%20NC). |
-| Силовой блок зонального управления | 1 | 1 | 2 | Кандидат — Eletechsup OPMSB08 на 8 каналов для №165 и OPMSA04 на 4 канала для №166. Исполнение `With Shell`, `NPN Input 12–24V`, `NPN Output`. Проверить работу в паре с Waveshare на периоде управления, допустимом для актуаторов. [AliExpress](https://www.aliexpress.com/item/1005007424984241.html), [описание вариантов](https://www.eletechsups.com/products/opmsa04-opmsb08-opmsc12-opmsd16-4-16ch-5a-plc-signal-amplifier-board-dc-3-3-24v-npn-pnp-logic-level-converter-with-opto-isolation-mos-output-for-industrial-automation). |
-| Квартирный импульсный водосчётчик | 2 | 2 | 4 | Кандидат — Декаст ВСКМ-15 ДГ2, 110 мм, геркон, арт. **72-15-253**. Подтвердить применимость к обеим линиям и цену импульса. Для существующих счётчиков МОП зарезервировать ещё по два DI на квартиру. [Карточка производителя](https://decast.com/catalog/product/schetchik-vody-dekast-vskm-15-dg2-110-mm/). [Поиск на AliExpress](https://aliexpress.ru/wholesale?SearchText=DECAST%20VSKM-15%20DG2%2072-15-253%20110%20mm%20pulse%20water%20meter). |
-| Щит и питание | 1 компл. | 1 компл. | 2 компл. | Корпус с DIN-рейкой, источник 24 В DC, защита цепей, клеммы, кабели и оконечивание RS-485. Номиналы и количество монтажных позиций определить по схеме подключения и итоговым моделям приводов. [Поиск на AliExpress](https://aliexpress.ru/wholesale?SearchText=24V%20DC%20DIN%20rail%20power%20supply). |
+<table>
+  <thead>
+    <tr>
+      <th rowspan="2" scope="col">Позиция</th>
+      <th colspan="2">Квартира №165</th>
+      <th colspan="2">Квартира №166</th>
+      <th rowspan="2" scope="col">Всего</th>
+      <th rowspan="2" scope="col">Модель, исполнение и ссылки</th>
+    </tr>
+    <tr>
+      <th scope="col">ГВС / ХВС</th>
+      <th scope="col">Отопление</th>
+      <th scope="col">ГВС / ХВС</th>
+      <th scope="col">Отопление</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">Контроллер</th>
+      <td colspan="2">1</td>
+      <td colspan="2">1</td>
+      <td>2</td>
+      <td>
+        <p>Waveshare ESP32-S3-POE-ETH-8DI-8DO. <a href="https://www.aliexpress.com/item/1005010008895605.html">AliExpress</a>, <a href="https://docs.waveshare.com/ESP32-S3-POE-ETH-8DI-8DO">документация</a>.</p>
+      </td>
+    </tr>
+    <tr>
+      <th scope="row">Измерение давления</th>
+      <td>8</td>
+      <td>2</td>
+      <td>8</td>
+      <td>2</td>
+      <td>20 датчиков<br>4 АЦП</td>
+      <td>
+        <p><strong>Датчик давления 4–20 мА.</strong> <strong>PT-506, 0–10 бар (0–1 МПа), 4–20 мА, G1/4</strong>, для петли 24 В DC. В карточке выбрать вариант <code>0–10 bar</code> или <code>0–1 MPa</code>. <a href="https://aliexpress.ru/item/1005004992430777.html">AliExpress, TOSEASTAR</a>, <a href="https://aliexpress.ru/item/4000229436439.html">AliExpress, второй продавец</a>, <a href="https://aliexpress.ru/item/1005009807695189.html">AliExpress, Vertex</a>, <a href="https://ouldsensors.com/products/pt-506/">паспорт семейства OULD</a>. Для ХВС и ГВС подтвердить допуск к контакту с питьевой водой. Для всех точек подтвердить допустимую температуру среды и питание петли конкретного исполнения.</p>
+        <p><strong>АЦП давления, 8 токовых входов.</strong> Waveshare Modbus RTU Analog Input 8CH, SKU <strong>25821</strong>, в карточке выбрать версию <code>Modbus RTU Analog Input 8CH</code> без <code>(B)</code>. По 16 входов на квартиру, 10 рабочих либо 12 с дополнительными точками PI. <a href="https://www.aliexpress.com/item/1005009515309085.html">AliExpress</a>, <a href="https://www.waveshare.com/wiki/Modbus_RTU_Analog_Input_8CH">настройка 4–20 мА и регистры</a>. Общий комплект для обеих систем, по 2 модуля на квартиру.</p>
+      </td>
+    </tr>
+    <tr>
+      <th scope="row">Измерение температуры</th>
+      <td>2</td>
+      <td>7</td>
+      <td>2</td>
+      <td>4</td>
+      <td>4 датчика воды<br>11 датчиков отопления<br>3 АЦП</td>
+      <td>
+        <p><strong>Датчик температуры воды.</strong> Предварительно NTC 10 кОм B3950 в исполнении для выбранного способа монтажа на ХВС и ГВС. При отдельном измерении ГВС до и после догрева добавить по одному датчику на квартиру. <a href="https://aliexpress.ru/wholesale?SearchText=NTC%2010K%20B3950%20temperature%20probe%20stainless%20steel%20thermowell">Поиск на AliExpress</a>.</p>
+        <p><strong>Датчик температуры отопления.</strong> Предварительно NTC 10 кОм B3950. По два датчика на общую подачу и обратку, остальные на обратки зон. <a href="https://aliexpress.ru/wholesale?SearchText=NTC%2010K%20B3950%20pipe%20temperature%20sensor%20clamp%20probe">Поиск на AliExpress</a>.</p>
+        <p><strong>АЦП температуры, 8 входов NTC.</strong> Eletechsup NT57B08, вариант <code>With DIN Case</code>. Ёмкость 16 / 8 входов. Выбор применим при NTC 10 кОм B3950. Модуль рассчитан на питание 7–25 В DC, проверить верхний предел щитового питания. <a href="https://www.aliexpress.com/item/1005009972994634.html">AliExpress</a>, <a href="https://eletechsup.com/products/nt57b08-8ch-temperature-resistance-acquisition-board">описание и команды Modbus</a>. Общие модули для обеих систем. Для №165 — 2 модуля, для №166 — 1 модуль.</p>
+      </td>
+    </tr>
+    <tr>
+      <th scope="row">Краны и клапаны</th>
+      <td>2 шаровых<br>2 соленоидных</td>
+      <td>2 шаровых</td>
+      <td>2 шаровых<br>2 соленоидных</td>
+      <td>2 шаровых</td>
+      <td>8 шаровых кранов<br>4 соленоидных клапана<br>2 релейных модуля</td>
+      <td>
+        <p><strong>Шаровой кран с электроприводом.</strong> DN20, по одному на ХВС, ГВС, Т1 и Т2 каждой квартиры. Выбрать исполнение после согласования напряжения питания и схемы управления приводом. Ссылка ведёт на поиск вариантов 24 В DC. <a href="https://aliexpress.ru/wholesale?SearchText=DN20%20G3%2F4%2024V%20DC%20normally%20closed%20motorized%20ball%20valve">Поиск на AliExpress</a>.</p>
+        <p><strong>Соленоидный клапан гигиенического душа.</strong> Росма СК-12-15, DN15, НЗ, 24 В, арт. <strong>13040</strong> по комплектации ОВК. Подтвердить исполнение катушки для 24 В DC. <a href="https://fwater.ru/catalog/zapornaya_armatura_i_reguliruyushchaya/solenoidnye_klapany/rosma_1/klapan_solenoidnyy_1_2_normalno_zakrytyy_du_15_mm_sk_12_15_vv_nz_24_v_rosma/">Карточка</a>. <a href="https://aliexpress.ru/wholesale?SearchText=ROSMA%20SK-12-15%2013040%2024V%20solenoid%20valve">Поиск на AliExpress</a>.</p>
+        <p><strong>Релейный модуль, 8 каналов.</strong> Waveshare Modbus RTU Relay (B), SKU <strong>25739</strong>. По шесть рабочих выходов, если шаровым приводам достаточно одной команды на кран. При раздельных командах открытия и закрытия обеспечить 10 выходов на квартиру. <a href="https://www.aliexpress.com/item/1005013088029374.html">AliExpress</a>, <a href="https://www.waveshare.com/wiki/Modbus_RTU_Relay_%28B%29">карта Modbus</a>. Общий модуль для обеих систем, по 1 на квартиру.</p>
+      </td>
+    </tr>
+    <tr>
+      <th scope="row">Зональное управление отоплением</th>
+      <td>—</td>
+      <td>5 актуаторов<br>1 силовой блок</td>
+      <td>—</td>
+      <td>2 актуатора<br>1 силовой блок</td>
+      <td>7 актуаторов<br>2 силовых блока</td>
+      <td>
+        <p><strong>Термоактуатор отопления.</strong> РЕХАУ UNI, 24 В, НЗ, арт. <strong>13683661001</strong> по ОВК. Перед подключением сверить допустимое питание и период управления. <a href="https://pro.rhsolutions.ru/catalog/sistemi-avtomatiki-otopleniya-i-vodosnabzheniya-349/termostati-nea-i-komponenti-375/servoprivod-rekhau-uni-7714/">Карточка производителя</a>. <a href="https://aliexpress.ru/wholesale?SearchText=REHAU%20UNI%2013683661001%2024V%20NC">Поиск на AliExpress</a>.</p>
+        <p><strong>Силовой блок зонального управления.</strong> Кандидат — Eletechsup OPMSB08 на 8 каналов для №165 и OPMSA04 на 4 канала для №166. Исполнение <code>With Shell</code>, <code>NPN Input 12–24V</code>, <code>NPN Output</code>. Проверить работу в паре с Waveshare на периоде управления, допустимом для актуаторов. <a href="https://www.aliexpress.com/item/1005007424984241.html">AliExpress</a>, <a href="https://www.eletechsups.com/products/opmsa04-opmsb08-opmsc12-opmsd16-4-16ch-5a-plc-signal-amplifier-board-dc-3-3-24v-npn-pnp-logic-level-converter-with-opto-isolation-mos-output-for-industrial-automation">описание вариантов</a>.</p>
+      </td>
+    </tr>
+    <tr>
+      <th scope="row">Квартирные импульсные водосчётчики</th>
+      <td>2</td>
+      <td>—</td>
+      <td>2</td>
+      <td>4</td>
+      <td>
+        <p>Кандидат — Декаст ВСКМ-15 ДГ2, 110 мм, геркон, арт. <strong>72-15-253</strong>. Подтвердить применимость к обеим линиям и цену импульса. Для существующих счётчиков МОП зарезервировать ещё по два DI на квартиру. <a href="https://decast.com/catalog/product/schetchik-vody-dekast-vskm-15-dg2-110-mm/">Карточка производителя</a>. <a href="https://aliexpress.ru/wholesale?SearchText=DECAST%20VSKM-15%20DG2%2072-15-253%20110%20mm%20pulse%20water%20meter">Поиск на AliExpress</a>.</p>
+      </td>
+    </tr>
+    <tr>
+      <th scope="row">Щит и питание</th>
+      <td colspan="2">1 компл.</td>
+      <td colspan="2">1 компл.</td>
+      <td>2 компл.</td>
+      <td>
+        <p>Корпус с DIN-рейкой, источник 24 В DC, защита цепей, клеммы, кабели и оконечивание RS-485. Номиналы и количество монтажных позиций определить по схеме подключения и итоговым моделям приводов. <a href="https://aliexpress.ru/wholesale?SearchText=24V%20DC%20DIN%20rail%20power%20supply">Поиск на AliExpress</a>.</p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+В подколонках указаны количества по системам. Количество общих АЦП и релейных модулей по каждой квартире указано рядом с моделью.
 
 ## Приёмка
 
